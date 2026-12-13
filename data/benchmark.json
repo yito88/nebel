@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-09-02T06:57:59Z",
-    "commit": "9a93532",
-    "run_number": 158,
-    "run_url": "https://github.com/yito88/nebel/actions/runs/33599601919",
-    "workloads": {
-      "search_only": {
-        "concurrency": 4,
-        "throughput_qps": 2062.170679642698,
-        "avg_latency_ms": 1.9246892814000007,
-        "p50_latency_ms": 1.867256,
-        "p95_latency_ms": 3.2332300000000003,
-        "p99_latency_ms": 4.168914999999999
-      },
-      "write_durable": {
-        "concurrency": 1,
-        "throughput_ops": 3066.9101418747355,
-        "avg_latency_ms": 0.3251707703999997,
-        "p50_latency_ms": 0.302649,
-        "p95_latency_ms": 0.439496,
-        "p99_latency_ms": 0.5318890000000001
-      },
-      "write_visible": {
-        "concurrency": 1,
-        "throughput_ops": 628.8119576755229,
-        "avg_latency_ms": 1.589555551999998,
-        "p50_latency_ms": 1.390831,
-        "p95_latency_ms": 1.7032370000000001,
-        "p99_latency_ms": 1.994465
-      },
-      "mix_80_20": {
-        "concurrency": 4,
-        "throughput_ops": 1345.9346142154102,
-        "read_avg_latency_ms": 2.3827930094527385,
-        "write_avg_latency_ms": 5.347930740816328,
-        "total_read_ops": 4020,
-        "total_write_ops": 980
-      }
-    }
-  },
-  {
     "date": "2026-09-03T06:55:38Z",
     "commit": "9a93532",
     "run_number": 159,
@@ -3994,6 +3954,46 @@
         "throughput_ops": 1829.3723462665116,
         "read_avg_latency_ms": 2.4067470850746275,
         "write_avg_latency_ms": 1.1503590102040822,
+        "total_read_ops": 4020,
+        "total_write_ops": 980
+      }
+    }
+  },
+  {
+    "date": "2026-12-13T15:30:51Z",
+    "commit": "9a93532",
+    "run_number": 259,
+    "run_url": "https://github.com/yito88/nebel/actions/runs/49126168081",
+    "workloads": {
+      "search_only": {
+        "concurrency": 4,
+        "throughput_qps": 1836.8710270449728,
+        "avg_latency_ms": 2.1578075945999973,
+        "p50_latency_ms": 1.981292,
+        "p95_latency_ms": 3.612391,
+        "p99_latency_ms": 5.5208
+      },
+      "write_durable": {
+        "concurrency": 1,
+        "throughput_ops": 3319.2011022036577,
+        "avg_latency_ms": 0.30071664499999995,
+        "p50_latency_ms": 0.21301699999999998,
+        "p95_latency_ms": 0.392692,
+        "p99_latency_ms": 3.0005859999999998
+      },
+      "write_visible": {
+        "concurrency": 1,
+        "throughput_ops": 578.1702041073198,
+        "avg_latency_ms": 1.7289775511999985,
+        "p50_latency_ms": 1.2861490000000002,
+        "p95_latency_ms": 1.6396570000000001,
+        "p99_latency_ms": 2.904965
+      },
+      "mix_80_20": {
+        "concurrency": 4,
+        "throughput_ops": 1940.9253666799113,
+        "read_avg_latency_ms": 2.3181316970149224,
+        "write_avg_latency_ms": 0.9417519561224497,
         "total_read_ops": 4020,
         "total_write_ops": 980
       }
