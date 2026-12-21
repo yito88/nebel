@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-09-11T08:08:41Z",
-    "commit": "9a93532",
-    "run_number": 166,
-    "run_url": "https://github.com/yito88/nebel/actions/runs/34576629397",
-    "ann_recall": 0.975,
-    "passed": true,
-    "mutation_passed": true
-  },
-  {
     "date": "2026-09-12T08:00:40Z",
     "commit": "9a93532",
     "run_number": 167,
@@ -896,6 +887,15 @@
     "run_number": 265,
     "run_url": "https://github.com/yito88/nebel/actions/runs/50605762628",
     "ann_recall": 0.974,
+    "passed": true,
+    "mutation_passed": true
+  },
+  {
+    "date": "2026-12-21T10:25:37Z",
+    "commit": "9a93532",
+    "run_number": 266,
+    "run_url": "https://github.com/yito88/nebel/actions/runs/50778498003",
+    "ann_recall": 0.978,
     "passed": true,
     "mutation_passed": true
   }
